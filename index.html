@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>songs BMI</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+     <link rel="icon" href="img/Imagem do WhatsApp de 2025-09-24 à(s) 20.11.20_98d60ff2.jpg" type="image/png">
+</head>
+<body>
+    <div class="player">
+        <div class="wrapper">
+            <div class="details">
+                <div class="now-playing">PLAYING x OF y</div>
+                <div class="track-art"></div>
+                <div class="track-name">Track name</div>
+                <div class="track-artistic">Track artist</div>
+            </div>
+            <div class="slider-container">
+                <div class="current-time">00:00</div>
+                <input type="range" min="1" max="100" value="0" class="seek-slider">
+                <div class="total-duration">00:00</div>
+            </div>
+            <div class="slider-container">
+                <i class="fas fa-volume-down"></i>
+                <input type="range" min="1" max="100" value="99" class="volume-slider">
+                <i class="fas fa-volume-up"></i>
+            </div>
+            <div class="buttons">
+                <div class="random-track">
+                    <i class="fas fa-random fa-2x" title="random"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div style="margin-top:20px; text-align:center;">
+        <input type="text" id="musica" placeholder="Digite o nome da música">
+        <button id="buscar">Tocar Preview</button>
+    </div>
+    <audio controls id="player">
+        <source id="audioSource" src="" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+ <script src='main.js'></script>
+    </body>
+</html>
